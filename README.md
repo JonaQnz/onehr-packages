@@ -11,6 +11,8 @@ A package is one JSON file in `submissions/`. It contains a form with its sectio
 
 | Package | Version | Content |
 | --- | --- | --- |
+| **Admission** | | |
+| Stationäre Aufnahme | 1.0.0 | Clinical example that combines allergies, medication, social history, vital signs, pain and care assessment |
 | **History** | | |
 | Allergien und Unverträglichkeiten | 1.0.0 | Trigger, reaction and state of clarification |
 | Medikationsanamnese | 1.0.0 | Medication actually taken, with schedule and source of information |
@@ -56,4 +58,4 @@ Check origin, usage rights, scripts and queries before submitting. Submissions m
 
 ## License
 
-The packages are licensed under the MIT License, like OnEHR itself. International openEHR archetypes used in the templates keep the license of their publisher.
+The packages are licensed under the [MIT License](LICENSE), like OnEHR itself. International openEHR archetypes used in the templates remain under CC BY-SA; the [NOTICE of OnEHR](https://github.com/JonaQnz/OnEHR/blob/main/NOTICE) names them.
